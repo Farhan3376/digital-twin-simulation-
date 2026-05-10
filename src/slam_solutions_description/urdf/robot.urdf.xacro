@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="slam_robot">
+
+  <xacro:include filename="base.xacro" />
+  <xacro:include filename="sensors.xacro" />
+  <xacro:include filename="gazebo.xacro" />
+
+</robot>

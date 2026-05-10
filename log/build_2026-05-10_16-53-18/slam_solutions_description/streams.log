@@ -1,0 +1,27 @@
+[0.014s] Invoking command in '/home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_description -- -j12 -l12
+[0.067s] Invoked command in '/home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_description -- -j12 -l12
+[0.069s] Invoking command in '/home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_description
+[0.079s] -- Install configuration: ""
+[0.079s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/urdf
+[0.079s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/urdf/gazebo.xacro
+[0.079s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/urdf/robot.urdf.xacro
+[0.079s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/urdf/base.xacro
+[0.079s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/urdf/sensors.xacro
+[0.079s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/rviz
+[0.079s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/rviz/urdf_config.rviz
+[0.080s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/ament_index/resource_index/package_run_dependencies/slam_solutions_description
+[0.080s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/ament_index/resource_index/parent_prefix_path/slam_solutions_description
+[0.080s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/environment/ament_prefix_path.sh
+[0.080s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/environment/ament_prefix_path.dsv
+[0.080s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/environment/path.sh
+[0.080s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/environment/path.dsv
+[0.081s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/local_setup.bash
+[0.081s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/local_setup.sh
+[0.081s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/local_setup.zsh
+[0.081s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/local_setup.dsv
+[0.081s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/package.dsv
+[0.081s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/ament_index/resource_index/packages/slam_solutions_description
+[0.081s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/cmake/slam_solutions_descriptionConfig.cmake
+[0.081s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/cmake/slam_solutions_descriptionConfig-version.cmake
+[0.081s] -- Up-to-date: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_description/share/slam_solutions_description/package.xml
+[0.106s] Invoked command in '/home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_description

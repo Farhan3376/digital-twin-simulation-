@@ -1,0 +1,44 @@
+[0.032s] Invoking command in '/home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/romi/farhan/digital twin/slam_solutions_ws/src/slam_solutions_gazebo -DCMAKE_INSTALL_PREFIX=/home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo
+[0.185s] -- The C compiler identification is GNU 11.4.0
+[0.289s] -- The CXX compiler identification is GNU 11.4.0
+[0.297s] -- Detecting C compiler ABI info
+[0.385s] -- Detecting C compiler ABI info - done
+[0.393s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.393s] -- Detecting C compile features
+[0.393s] -- Detecting C compile features - done
+[0.396s] -- Detecting CXX compiler ABI info
+[0.471s] -- Detecting CXX compiler ABI info - done
+[0.477s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.478s] -- Detecting CXX compile features
+[0.478s] -- Detecting CXX compile features - done
+[0.480s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.644s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.747s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.822s] -- Added test 'lint_cmake' to check CMake code style
+[0.823s] -- Added test 'xmllint' to check XML markup files
+[0.824s] -- Configuring done
+[0.828s] -- Generating done
+[0.830s] -- Build files have been written to: /home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_gazebo
+[0.833s] Invoked command in '/home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/romi/farhan/digital twin/slam_solutions_ws/src/slam_solutions_gazebo -DCMAKE_INSTALL_PREFIX=/home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo
+[0.835s] Invoking command in '/home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_gazebo -- -j12 -l12
+[0.872s] Invoked command in '/home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_gazebo -- -j12 -l12
+[0.883s] Invoking command in '/home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_gazebo
+[0.890s] -- Install configuration: ""
+[0.890s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/slam_solutions_gazebo/worlds
+[0.890s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/slam_solutions_gazebo/worlds/indoor.world
+[0.891s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/ament_index/resource_index/package_run_dependencies/slam_solutions_gazebo
+[0.891s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/ament_index/resource_index/parent_prefix_path/slam_solutions_gazebo
+[0.891s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/slam_solutions_gazebo/environment/ament_prefix_path.sh
+[0.891s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/slam_solutions_gazebo/environment/ament_prefix_path.dsv
+[0.891s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/slam_solutions_gazebo/environment/path.sh
+[0.891s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/slam_solutions_gazebo/environment/path.dsv
+[0.891s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/slam_solutions_gazebo/local_setup.bash
+[0.891s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/slam_solutions_gazebo/local_setup.sh
+[0.891s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/slam_solutions_gazebo/local_setup.zsh
+[0.891s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/slam_solutions_gazebo/local_setup.dsv
+[0.892s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/slam_solutions_gazebo/package.dsv
+[0.893s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/ament_index/resource_index/packages/slam_solutions_gazebo
+[0.893s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/slam_solutions_gazebo/cmake/slam_solutions_gazeboConfig.cmake
+[0.893s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/slam_solutions_gazebo/cmake/slam_solutions_gazeboConfig-version.cmake
+[0.893s] -- Installing: /home/romi/farhan/digital twin/slam_solutions_ws/install/slam_solutions_gazebo/share/slam_solutions_gazebo/package.xml
+[0.895s] Invoked command in '/home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/romi/farhan/digital twin/slam_solutions_ws/build/slam_solutions_gazebo
